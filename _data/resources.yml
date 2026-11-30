@@ -1,4 +1,4 @@
-- title: "Grunow, Tristan. “A Reexamination of the ‘Shock of Hiroshima’: The Japanese Bomb Projects and the Surrender Decision.” The Journal of American-East Asian Relations 12, no. 3/4 (2003): 155–89. http://www.jstor.org/stable/23613228."
+- title: "Grunow, Tristan. “A Reexamination of the ‘Shock of Hiroshima’: The Japanese Bomb Projects and the Surrender Decision.” The Journal of American-East Asian Relations 12, no. 3/4 (2003): 155–89."
   url: "http://www.jstor.org/stable/23613228"
   category: "Article"
   place: "Hiroshima Hypocenter"
@@ -11,3 +11,32 @@
   place: "My place"
   added_by: "My name"
   note: "One sentence on why it is useful."
+
+-title: "Name of the second resource"
+  url: "https://example.org/second"
+  category: "Map"
+  place: "My place"
+  added_by: "My name"
+  note: "One sentence on why it is useful."
+
+- title: "Name of the second resource"
+  url: "https://example.org/second"
+  category: "Map"
+  place: "My place"
+  added_by: "My name"
+  note: "One sentence on why it is useful."
+
+- title: "Name of the second resource"
+  url: "https://example.org/second"
+  category: "Map"
+  place: "My place"
+  added_by: "My name"
+  note: "One sentence on why it is useful."
+  
+  - title: "Name of the second resource"
+  url: "https://example.org/second"
+  category: "Map"
+  place: "My place"
+  added_by: "My name"
+  note: "One sentence on why it is useful."
+
