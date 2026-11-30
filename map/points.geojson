@@ -1,5 +1,4 @@
-{
-"type": "FeatureCollection",
+{"type": "FeatureCollection",
 "name": "points",
 "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
 "features": [
@@ -15,6 +14,4 @@
 {"type":"Feature","properties":{"Name":"Trinity Test Site","Description":"The Site of the First Nuclear Bomb tested by the Manhattan Project","Source":null,"type 1":"Outside","Date":1945,"type":"connected"},"geometry":{"type":"Point","coordinates":[-106.475714,33.677285]}},
 {"type":"Feature","properties":{"Date":"","Name":"Washington DC","type":"connected","Description":"The Atomic Bombing of Hiroshima and Nagasaki and the end of World War Two would establish the United States briefly as the first and only Nuclear superpower, setting the stage for the Cold War.","Source":0},"geometry":{"type":"Point","coordinates":[-77.001226,38.888911]}},
 {"type":"Feature","geometry":{"type":"Point","coordinates":[37.617559,55.75124]},"properties":{"label":"","Name":"Moscow, Russia","type 1":"connected","type":"connected","Description":"In 1949 the Soviet Union succesfully created their own nuclear weapons, thus ending the US's nuclear dominance. The rising nuclear superpowers and the resulting Cold War cemented a global fear of the weapons that destroyed Hiroshima and Nagasaki being unleashed on the world again."}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[13.070776,52.419311]},"properties":{"label":"","Date":1945,"Name":"Potsdam Conference","Description":"On July 26th 1945, during the Potsdam Conference the Potsdam Declaration was announced, demanding the immediate surrender of Imperial Japan, under the threat of \"Prompt and Utter Destruction.\"<br><img src='../images/TheBigThree.jpg' width='220' alt='Truman, Stalin and Churchill at the Potsdam Conference'>","type":"connected"}}
-]
-}
+{"type":"Feature","geometry":{"type":"Point","coordinates":[13.070776,52.419311]},"properties":{"label":"","Date":1945,"Name":"Potsdam Conference","Description":"On July 26th 1945, during the Potsdam Conference the Potsdam Declaration was announced, demanding the immediate surrender of Imperial Japan, under the threat of \"Prompt and Utter Destruction.\"<br><img src='../images/TheBigThree.jpg' width='220' alt='Truman, Stalin and Churchill at the Potsdam Conference'>","type":"connected"}}]}
